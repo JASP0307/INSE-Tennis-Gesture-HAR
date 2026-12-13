@@ -1,0 +1,6 @@
+# Los CSV (envíos y registro) se guardan byte a byte, sin convertir finales de línea
+*.csv -text
+*.npy binary
+*.npz binary
+*.keras binary
+*.png binary

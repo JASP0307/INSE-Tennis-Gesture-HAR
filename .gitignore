@@ -1,0 +1,10 @@
+# Datos del challenge: se descargan con ref/download_data.py (no se redistribuyen)
+challenge_data/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+desktop.ini
+
+# Salida de scripts/predecir_final.py (idéntica a submissions/v2_reproducible.csv)
+submissions/v2_reproducible_desde_pesos.csv

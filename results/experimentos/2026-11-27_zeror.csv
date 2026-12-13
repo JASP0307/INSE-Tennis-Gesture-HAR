@@ -1,0 +1,2 @@
+fecha,id,autor,datos,preprocesado,features,modelo,hiperparametros,protocolo,macro_f1,ic_inf,ic_sup,accuracy,f1_commercial,f1_custom,peor_sujeto,f1_peor_sujeto,f1_media_sujetos,n_boot,duracion_s,observaciones
+2026-11-27 14:25,zeror,R1,train P1-P12,ninguno,72 funcionales,DummyClassifier,DummyClassifier(strategy='most_frequent'),LOSO-12 · Macro F1 sobre OOF juntas · IC95 bootstrap de sujetos,4.76,4.76,4.76,16.67,4.76,4.76,P1-Commercial,4.76,4.76,1000,0.1,Suelo: clase más frecuente
