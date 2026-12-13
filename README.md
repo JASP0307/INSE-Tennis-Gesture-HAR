@@ -1,10 +1,13 @@
 # INSE Challenge 2026/27 · Tennis Gesture HAR
 
-**Equipo:** Abner Suárez, Carlos López, Daniela Montano y Minerva Pla
+**Equipo:** Abner Suárez, Carlos López, Daniela Montaño y Minerva Pla
 Inteligencia de Sistemas Electrónicos · MUISE · UPM
 
 **Envío final (v2):** `submissions/INSE_Abner_Carlos_Daniela_Minerva_v2.csv`.
 **Macro F1 en LOSO-12: 95,93 %** (IC 95 % 92,43–98,51), frente al 69,47 % del baseline.
+**Macro F1 en el test oficial (P13–P20): 97,51 %**, 2.º puesto del leaderboard.
+
+**Póster:** [`poster/poster_INSE_Tennis_HAR.pdf`](poster/poster_INSE_Tennis_HAR.pdf) · *Clasificador de gestos de tenis independiente del jugador* (A0).
 
 ## Equipo y roles
 
@@ -70,7 +73,8 @@ scripts/        verificar_registro.py y predecir_final.py
 results/        experimentos/ (registro) y oof/ (predicciones fuera de ronda)
 models/final/   pesos del modelo final: etapa1/, etapa2/ y pseudoetiquetas.csv
 submissions/    los CSV enviados (v1, v2) y el regenerado desde los pesos
-poster/figuras/ figuras del póster y los scripts que las generan
+poster/         el póster en PDF (A0)
+  figuras/      sus figuras y los scripts que las generan
 ```
 
 ## Cómo reproducir
